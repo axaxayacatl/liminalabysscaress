@@ -1,84 +1,78 @@
 # LIMINAL ABYSS CARESS
-### A Digital Exhibition Archive by AXAYACATL
+### A Software Boutique by AXAYACATL
 
-**LIMINAL ABYSS CARESS** is a code-based visual publishing project exploring the intersection of digital galleries, experimental image-making, virtual exhibition design and interactive visual culture.
+**LIMINAL ABYSS CARESS** is a software boutique founded by AXAYACATL, focused on experimental software development, digital environments, interactive visual systems and browser-based creative technologies.
 
-The project operates as a continuously expanding collection of independently designed virtual exhibitions, presented through a unified digital publication.
+The studio explores software as both a functional medium and an artistic practice, combining programming, interface design, digital architecture and visual research.
+
+Its work spans independent software concepts, experimental web applications, interactive publishing systems and virtual exhibition environments.
+
+## Practice
+
+LIMINAL ABYSS CARESS approaches software development through a combination of technical experimentation and fine-art sensibilities.
+
+Its areas of practice include:
+
+- **Software Development** — Browser-based applications, independent software projects and interactive systems.
+- **Digital Environments** — Virtual spaces, interactive galleries and experimental web environments.
+- **Interface Design** — Experimental interfaces, visual systems and unconventional interaction models.
+- **Creative Technology** — Code-based visual experimentation, generative systems and digital tools.
+- **Digital Publishing** — Interactive publications, visual archives and browser-native exhibition platforms.
+- **Visual Research** — Experimental image-making, digital composition and material-oriented research.
+
+## Digital Publishing & Exhibitions
+
+LIMINAL ABYSS CARESS develops visual publishing experiences that treat the browser as both a publication medium and an exhibition space.
+
+Its ongoing visual publication operates through independently designed editions, each functioning as an interactive virtual exhibition.
 
 > The issue is the exhibition. The website is the magazine. The archive is the collection.
 
-## Concept
+Each edition can establish its own visual identity, architectural environment, artwork sequence and navigation system.
 
-LIMINAL ABYSS CARESS approaches digital publishing as an exhibition-based experience.
-
-Rather than conventional articles or editorial features, its content consists entirely of visual works presented within individually designed virtual gallery environments.
-
-Each edition constitutes an independent exhibition. Visitors can enter, navigate, inspect and experience its visual collection directly through a web browser.
-
-The publication provides the overarching framework; each exhibition establishes its own visual identity, spatial composition and presentation.
-
-## Exhibition Structure
-
-Each edition functions as a self-contained virtual experience.
+The publication is organized through three principal elements:
 
 - **Editions** — Individually numbered visual releases.
 - **Exhibitions** — Interactive gallery environments belonging to each edition.
-- **Collections** — Artwork and image sequences presented within exhibitions.
-- **Archive** — A permanent index of published and previously exhibited editions.
+- **Archive** — A permanent collection of accessible virtual exhibitions.
 
-Exhibitions may incorporate experimental photography, digital artwork, CGI, visual research, material studies, image sequences and other forms of visual experimentation.
+The visual content may include experimental photography, CGI, digital artwork, material studies, image sequences and visual research.
 
-## Digital Architecture
+## Software Architecture
 
-The project is developed entirely through browser-native technologies.
+The studio prioritizes lightweight, browser-native development and accessible implementation.
 
 | Technology | Application |
 |---|---|
-| HTML5 | Publication and exhibition structure |
-| CSS3 | Visual systems and gallery environments |
-| JavaScript | Navigation and interactive experiences |
-| CSS 3D | Spatial presentation and transitions |
+| HTML5 | Web applications and digital structures |
+| CSS3 | Interfaces, visual systems and environments |
+| JavaScript | Application logic and interactions |
+| CSS 3D | Spatial interfaces and virtual galleries |
 | Browser APIs | Native browser functionality |
 
-The architecture prioritizes lightweight implementation, portability and minimal dependencies.
+Projects may prioritize minimal dependencies, portable architecture, direct code authorship and reduced infrastructure requirements.
 
-No database, CMS, proprietary gallery platform or dedicated application is required.
+## Development Philosophy
 
-## Archive
+LIMINAL ABYSS CARESS considers software development an expansive creative discipline.
 
-The archive functions as a permanent exhibition index.
+Technical systems are approached as opportunities for experimentation in interaction, perception, spatial composition and digital presentation.
 
-Each edition retains its individual identity, artwork sequence, gallery presentation and associated metadata.
+Rather than separating functional software from artistic production, the studio investigates their intersections.
 
-Archived exhibitions remain accessible as independent virtual experiences rather than becoming static publication records.
+This includes the development of software experiences that can operate simultaneously as practical tools, interactive artworks, publishing systems and digital environments.
 
-## Design Direction
+## Direction
 
-The visual language is intentionally experimental and may vary between editions.
+LIMINAL ABYSS CARESS maintains an evolving practice across software engineering, experimental interface development, virtual environments and visual culture.
 
-The publication establishes a consistent navigational framework while allowing individual exhibitions to explore different approaches to:
-
-- Digital architecture
-- Experimental editorial composition
-- Fine-art photography
-- Anatomical and material imagery
-- Virtual exhibition environments
-- Image-based research
-- Interactive visual presentation
-
-## Project Philosophy
-
-LIMINAL ABYSS CARESS treats the browser as both a publishing medium and an exhibition space.
-
-It explores how visual collections can be authored, organized, experienced and preserved through code without depending on conventional publishing infrastructure.
-
-The result is an evolving digital exhibition archive in which every edition contributes an independent environment to a larger collection.
+Its projects are developed as independent explorations within a broader software and digital arts practice.
 
 ## Credits
 
 **LIMINAL ABYSS CARESS**  
-Created by **AXAYACATL**
+Software boutique by **AXAYACATL**
 
-Digital publishing · Virtual exhibitions · Visual research · Interactive environments
+Software Development · Creative Technology · Digital Environments · Interactive Publishing · Visual Research
 
 © 2026 AXAYACATL
