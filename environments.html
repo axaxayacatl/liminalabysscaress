@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIMINAL ABYSS CARESS — AXAYACATL</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --paper: #faf9f7;
+  --ink: #171717;
+  --muted: #92908d;
+  --line: #dedcd8;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+body {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: 27px 34px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 10px;
+  letter-spacing: .08em;
+  line-height: 1.8;
+}
+
+.brand {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+
+.header-meta {
+  text-align: right;
+  color: var(--muted);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: .25em;
+  color: var(--muted);
+  margin-bottom: 39px;
+}
+
+h1 {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(36px, 8vw, 104px);
+  font-weight: 300;
+  letter-spacing: -.085em;
+  line-height: .95;
+}
+
+h1 span {
+  display: block;
+}
+
+h1 span:last-child {
+  font-weight: 400;
+}
+
+.period {
+  color: #a7a19d;
+}
+
+.subtitle {
+  margin-top: 43px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: .12em;
+  color: #77736f;
+}
+
+.coordinates {
+  margin-top: 75px;
+  width: min(320px, 80vw);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+
+.coordinate {
+  font-size: 9px;
+  letter-spacing: .08em;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.coordinate:first-child {
+  border-right: 1px solid var(--line);
+}
+
+.coordinate strong {
+  display: block;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 9px;
+  letter-spacing: .08em;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+footer a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #999;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 21px 19px;
+  }
+
+  header, footer {
+    font-size: 8px;
+  }
+
+  h1 {
+    font-size: clamp(39px, 12vw, 68px);
+  }
+
+  .subtitle {
+    font-size: 9px;
+    line-height: 1.8;
+    max-width: 270px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <div class="brand">LIMINAL ABYSS CARESS</div>
+    <div>BY AXAYACATL</div>
+  </div>
+
+  <div class="header-meta">
+    DIGITAL EXHIBITION ARCHIVE<br>
+    EST. 2026
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">A VISUAL MAGAZINE / VIRTUAL GALLERIES</div>
+
+  <h1>
+    <span>NOT YET</span>
+    <span>NOW<span class="period">.</span></span>
+  </h1>
+
+  <div class="subtitle">
+    AN ONGOING COLLECTION OF VIRTUAL EXHIBITIONS.
+  </div>
+
+  <div class="coordinates">
+    <div class="coordinate">
+      <strong>001 — ∞</strong>
+      ISSUE INDEX
+    </div>
+    <div class="coordinate">
+      <strong>IN PROGRESS</strong>
+      EXHIBITION ARCHIVE
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div>
+    LIMINAL ABYSS CARESS<br>
+    VISUAL CULTURE / DIGITAL SPACE
+  </div>
+
+  <div style="text-align:right">
+    <a href="https://axayacatl.neocities.org/">AXAYACATL</a><br>
+    © 2026
+  </div>
+</footer>
+
+</body>
+</html>
+```
